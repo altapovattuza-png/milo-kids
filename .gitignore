@@ -1,0 +1,16 @@
+.DS_Store
+**/.DS_Store
+
+# Local ffmpeg binary
+bin/
+
+# Build / temp artifacts
+output/
+
+# Video — never commit
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.m4v

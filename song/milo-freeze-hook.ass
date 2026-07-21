@@ -1,0 +1,27 @@
+[Script Info]
+Title: Milo Freeze
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cyan,Arial Rounded MT Bold,70,&H00FFC200,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,50,50,260,1
+Style: Lime,Arial Rounded MT Bold,70,&H006BFF7B,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,50,50,260,1
+Style: Pink,Arial Rounded MT Bold,96,&H006D4DFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,8,0,2,50,50,250,1
+Style: Gold,Arial Rounded MT Bold,78,&H0003B7FF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,50,50,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.50,Cyan,,0,0,0,,Ready? Go!
+Dialogue: 0,0:00:01.50,0:00:04.50,Lime,,0,0,0,,Wiggle wiggle, bounce bounce bounce
+Dialogue: 0,0:00:04.50,0:00:06.30,Lime,,0,0,0,,Wiggle wiggle, here we go!
+Dialogue: 0,0:00:06.30,0:00:07.20,Gold,,0,0,0,,3! 2! 1!
+Dialogue: 0,0:00:07.20,0:00:08.50,Pink,,0,0,0,,FREEZE!
+Dialogue: 0,0:00:08.50,0:00:09.00,Gold,,0,0,0,,Hold it…
+Dialogue: 0,0:00:09.00,0:00:11.20,Lime,,0,0,0,,Wiggle — FREEZE!
+Dialogue: 0,0:00:11.20,0:00:12.40,Cyan,,0,0,0,,Milo says FREEZE!
+Dialogue: 0,0:00:12.40,0:00:12.80,Gold,,0,0,0,,3! 2! 1!
+Dialogue: 0,0:00:12.80,0:00:13.50,Pink,,0,0,0,,FREEZE!
