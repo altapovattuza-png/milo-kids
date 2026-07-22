@@ -1,0 +1,23 @@
+[Script Info]
+Title: Milo Potty Final
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Gold,DejaVu Sans,68,&H0003B7FF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,40,40,280,1
+Style: Pink,DejaVu Sans,78,&H006D4DFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,8,0,2,40,40,280,1
+Style: Cyan,DejaVu Sans,72,&H00FFC200,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,40,40,280,1
+Style: Lime,DejaVu Sans,72,&H006BFF7B,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,40,40,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.20,Gold,,0,0,0,,Great job is done!
+Dialogue: 0,0:00:02.20,0:00:04.80,Cyan,,0,0,0,,Milo’s happy — full of fun!
+Dialogue: 0,0:00:04.80,0:00:07.00,Lime,,0,0,0,,On the potty — safe and sound!
+Dialogue: 0,0:00:07.00,0:00:09.50,Pink,,0,0,0,,Happy Milo all around!
+Dialogue: 0,0:00:09.50,0:00:11.80,Cyan,,0,0,0,,Milo, Milo — yay for you!
+Dialogue: 0,0:00:11.80,0:00:15.00,Pink,,0,0,0,,Blue potty — I love you!
