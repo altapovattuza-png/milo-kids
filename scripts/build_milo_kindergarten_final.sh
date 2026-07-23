@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Final Milo Kindergarten Shorts: 9:16 + tempo-fit hook + ASS + subscribe CTA.
+# Final Milo Kindergarten Shorts: 9:16 + hook + ASS + subscribe CTA.
 # Usage: ./scripts/build_milo_kindergarten_final.sh [kling.mp4] [song.mp3]
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -11,12 +11,11 @@ ASS="$ROOT/song/milo-kindergarten-final.ass"
 OUT="$ROOT/output/milo-kindergarten-FINAL-1080.mp4"
 mkdir -p "$ROOT/output" /tmp/kinder-final "$ROOT/audio"
 
-# Full Suno hook (~20s lyrics) → ~10s to match Kling clip
-"$FF" -y -i "$AUD" -ss 0 -t 19.85 \
-  -af "atempo=1.985,volume=1.25,afade=t=in:d=0.04,afade=t=out:st=9.4:d=0.55,loudnorm=I=-11:TP=-1.0:LRA=8" \
-  -ar 44100 -ac 2 -t 10.05 /tmp/kinder-final/hook10.wav
+# Morning-song cold open (ss=0) → ~10s to match Kling clip
+"$FF" -y -ss 0 -t 10.05 -i "$AUD" \
+  -af "volume=1.2,afade=t=in:d=0.04,afade=t=out:st=9.45:d=0.55,loudnorm=I=-11:TP=-1.0:LRA=8" \
+  -ar 44100 -ac 2 /tmp/kinder-final/hook10.wav
 
-cp /tmp/kinder-final/hook10.wav "$ROOT/audio/milo-kindergarten-final-10s.wav"
 "$FF" -y -i /tmp/kinder-final/hook10.wav -codec:a libmp3lame -b:a 192k \
   "$ROOT/audio/milo-kindergarten-final-10s.mp3"
 
