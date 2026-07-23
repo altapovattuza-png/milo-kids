@@ -15,7 +15,7 @@ ASS_ESC=$(python3 -c "import pathlib; print(pathlib.Path('$ASS').as_posix().repl
 crop=1080:1920,unsharp=5:5:0.4:5:5:0.0,fps=30,format=yuv420p[base];\
 [base]ass=${ASS_ESC}[v];\
 [1:a]aformat=sample_rates=44100:channel_layouts=stereo,\
-afade=t=in:d=0.05,afade=t=out:st=6.5:d=0.5[a]" \
+afade=t=in:d=0.05,afade=t=out:st=7.2:d=0.5[a]" \
   -map "[v]" -map "[a]" \
   -c:v libx264 -preset medium -crf 17 -profile:v high \
   -c:a aac -b:a 192k -movflags +faststart -shortest \
