@@ -1,0 +1,26 @@
+[Script Info]
+Title: Milo Kindergarten Final
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Fear,DejaVu Sans,70,&H0003B7FF,&H000000FF,&H00FFFFFF,&H64000000,-1,0,0,0,100,100,0,0,1,8,0,2,48,48,270,1
+Style: Calm,DejaVu Sans,72,&H00FFC200,&H000000FF,&H00FFFFFF,&H64000000,-1,0,0,0,100,100,0,0,1,8,0,2,48,48,270,1
+Style: Friends,DejaVu Sans,80,&H006D4DFF,&H000000FF,&H00FFFFFF,&H64000000,-1,0,0,0,100,100,0,0,1,9,0,2,48,48,270,1
+Style: Play,DejaVu Sans,76,&H006BFF7B,&H000000FF,&H00FFFFFF,&H64000000,-1,0,0,0,100,100,0,0,1,8,0,2,48,48,270,1
+Style: Yay,DejaVu Sans,88,&H0048C8FF,&H000000FF,&H00FFFFFF,&H64000000,-1,0,0,0,100,100,0,0,1,10,0,2,48,48,270,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.40,Fear,,0,0,0,,{\fscx90\fscy90\t(0,180,\fscx110\fscy110)\t(180,320,\fscx100\fscy100)}Oh no… kindergarten?
+Dialogue: 0,0:00:01.70,0:00:02.50,Calm,,0,0,0,,{\fscx90\fscy90\t(0,160,\fscx108\fscy108)\t(160,280,\fscx100\fscy100)}Don’t be scared!
+Dialogue: 0,0:00:02.80,0:00:03.90,Calm,,0,0,0,,{\fscx90\fscy90\t(0,160,\fscx110\fscy110)\t(160,280,\fscx100\fscy100)}Look — new friends!
+Dialogue: 0,0:00:04.20,0:00:05.60,Friends,,0,0,0,,{\fscx88\fscy88\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}Hi pink! Hi green!
+Dialogue: 0,0:00:05.70,0:00:06.90,Play,,0,0,0,,{\fscx90\fscy90\t(0,160,\fscx110\fscy110)\t(160,280,\fscx100\fscy100)}Come play cars!
+Dialogue: 0,0:00:07.00,0:00:08.20,Play,,0,0,0,,{\fscx90\fscy90\t(0,160,\fscx112\fscy112)\t(160,280,\fscx100\fscy100)}Laugh laugh laugh!
+Dialogue: 0,0:00:08.40,0:00:09.40,Friends,,0,0,0,,{\fscx90\fscy90\t(0,160,\fscx110\fscy110)\t(160,280,\fscx100\fscy100)}Friends with Milo!
+Dialogue: 0,0:00:09.40,0:00:10.00,Yay,,0,0,0,,{\fscx80\fscy80\t(0,200,\fscx120\fscy120)\t(200,360,\fscx100\fscy100)}Yay!
